@@ -1,0 +1,7 @@
+import UserInfo from "@/types/UserInfo";
+import instance from ".";
+
+const login = async (userInfo: UserInfo) => {
+    const { data } = await instance.post("/auth/login", userInfo);
+    return data;
+};
